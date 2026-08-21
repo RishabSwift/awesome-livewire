@@ -40,6 +40,7 @@ Inspired by [imliam/awesome-livewire](https://github.com/imliam/awesome-livewire
 * [Livewire Sortable](https://github.com/livewire/sortable) - Bring drag/sort capability to your Livewire application
 * [LivewireUI Modal](https://github.com/livewire-ui/modal) - Build modals using Livewire that supports child modals and also maintains state
 * [LivewireUI Spotlight](https://github.com/livewire-ui/spotlight) - Build Alfred-like functionality to your application
+* [Slate](https://github.com/electrikhq/slate) - shadcn-inspired Blade UI kit for Laravel with Tailwind CSS v4 and Livewire-ready forms
 * [Livewire Charts](https://github.com/asantibanez/livewire-charts) - Create line, pie and bar charts easily
 * [Bootstrap UI Starter Kit](https://github.com/bastinald/ui) - Bootstrap 5 UI and CRUD starter Kit for your Livewire apps
 
